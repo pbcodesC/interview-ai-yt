@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://interview-ai-backend-um0a.onrender.com/api/$1"
+    }
+  ]
+}
